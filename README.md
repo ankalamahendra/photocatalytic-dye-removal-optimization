@@ -62,8 +62,6 @@ Deep Neural Networks provide a highly accurate and statistically validated appro
 
 ```
 photocatalytic-dye-removal-optimization/
-├── notebooks/
-│   └── dye_removal_dnn_rf.ipynb       # DNN & Random Forest model code
 ├── report/
 │   └── Photocatalytic_Dye_Removal_Report.pdf   # Full project report
 ├── results/
@@ -76,13 +74,5 @@ photocatalytic-dye-removal-optimization/
 ## Tools & Technologies
 
 Python · TensorFlow/Keras · Scikit-learn · Pandas · NumPy · SPSS
-
-## How to Run
-
-1. Clone this repository
-2. Open `notebooks/dye_removal_dnn_rf.ipynb` in Jupyter or Google Colab
-3. See `report/` for the full write-up, including detailed methodology, statistical analysis, and discussion
-
----
 
 **Recognition:** Best Poster Award for presenting this research.
